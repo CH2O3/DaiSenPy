@@ -1,0 +1,10 @@
+[package]
+name = "DaiSenPy"
+version = "0.1.0"
+edition = "2021"
+description = "模写用アタリ格子オーバーレイ & クリスタ向けレイヤー分け白紙PSD生成ツール"
+
+[dependencies]
+eframe = "0.31"
+image = "0.25"
+rfd = "0.15"
